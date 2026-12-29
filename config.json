@@ -20,4 +20,40 @@
     "is_approved": true,
     "max_chapter_limit": 1
   }
+  "CANTHO_VN_01": {
+    "academy_name": "Trung tâm Giáo dục Ngôn ngữ Hàn Quốc Cần Thơ - 껀터한국어교육센터",
+    "country": "베트남",
+    "target_language": "베트남어",
+    "is_approved": true,
+    "max_chapter_limit": 1
+  },
+  "ILH_KG_01": {
+    "academy_name": "International Language House (ILH)",
+    "country": "키르기스스탄",
+    "target_language": "러시아어",
+    "is_approved": true,
+    "max_chapter_limit": 1
+  },
+  "MAOMI_MX_01": {
+    "academy_name": "Maomi Laoshi / Academia Maomi Laoshi",
+    "country": "멕시코",
+    "target_language": "스페인어",
+    "is_approved": true,
+    "max_chapter_limit": 1
+  },
+  "NEXTGEN_MY_01": {
+    "academy_name": "Next Generations Language Centre",
+    "country": "말레이시아",
+    "target_language": "영어",
+    "is_approved": true,
+    "max_chapter_limit": 1
+  },
+  "TODDLE_NP_01": {
+    "academy_name": "Toddle Multipurpose Company",
+    "country": "네팔",
+    "target_language": "네팔어",
+    "is_approved": false,
+    "max_chapter_limit": 1
+  }
 }
+```[cite: 22]
