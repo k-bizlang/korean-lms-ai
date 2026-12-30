@@ -52,7 +52,7 @@
     "academy_name": "Toddle Multipurpose Company",
     "country": "네팔",
     "target_language": "네팔어",
-    "is_approved": false,
+    "is_approved": true,
     "max_chapter_limit": 1
   }
 }
